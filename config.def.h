@@ -1,6 +1,6 @@
 /* user and group to drop privileges to */
-static const char *user  = "nobody";
-static const char *group = "nogroup";
+static const char *user  = "eric";
+static const char *group = "eric";
 
 static const char *colorname[NUMCOLS] = {
 	[INIT] =   "black",     /* after initialization */
@@ -12,5 +12,5 @@ static const char *colorname[NUMCOLS] = {
 static const int failonclear = 1;
 
 /* Background image path, should be available to the user above */
-static const char* background_image = "";
-static const int blur_radius = -1;
+static const char* background_image = "/home/eric/Pictures/Backgrounds/Current_Background.jpg";
+static const int blur_radius = 10;
